@@ -43,8 +43,8 @@ def home():
 def login():
     error = None
     if request.method == "POST":
-        if request.form.get("username", "").strip() == "admin" and request.form.get("password", "").strip() == "password":
-            return "<h2 style='font-family:Arial;text-align:center;margin-top:50px;color:#16a34a;'>Login Berhasil! Selamat datang, admin.</h2>"
+        if request.form.get("username", "").strip() == "admin" and request.form.get("password", "").strip() == "admin123":
+            return "<h2 style='font-family:Arial;text-align:center;margin-top:50px;color:#16a34a;'>Login Berhasil! Selamat datang, Tuan.</h2>"
         error = "Username atau password salah!"
     return render_template_string(LOGIN_HTML, error=error)
 
